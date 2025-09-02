@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\grace\\source\\repos\\NameListIndexer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{202DDF3F-FC1E-40CF-BAB4-71561418D48E}|NameListIndexer\\NameListIndexer.csproj|c:\\users\\grace\\source\\repos\\namelistindexer\\namelistindexer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{202DDF3F-FC1E-40CF-BAB4-71561418D48E}|NameListIndexer\\NameListIndexer.csproj|solutionrelative:namelistindexer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{202DDF3F-FC1E-40CF-BAB4-71561418D48E}|NameListIndexer\\NameListIndexer.csproj|C:\\Users\\grace\\source\\repos\\NameListIndexer\\namelistindexer\\namelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{202DDF3F-FC1E-40CF-BAB4-71561418D48E}|NameListIndexer\\NameListIndexer.csproj|solutionrelative:namelistindexer\\namelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NameList.cs",
+              "DocumentMoniker": "C:\\Users\\grace\\source\\repos\\NameListIndexer\\NameListIndexer\\NameList.cs",
+              "RelativeDocumentMoniker": "NameListIndexer\\NameList.cs",
+              "ToolTip": "C:\\Users\\grace\\source\\repos\\NameListIndexer\\NameListIndexer\\NameList.cs",
+              "RelativeToolTip": "NameListIndexer\\NameList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:56:48.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\grace\\source\\repos\\NameListIndexer\\NameListIndexer\\Program.cs",
+              "RelativeDocumentMoniker": "NameListIndexer\\Program.cs",
+              "ToolTip": "C:\\Users\\grace\\source\\repos\\NameListIndexer\\NameListIndexer\\Program.cs",
+              "RelativeToolTip": "NameListIndexer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:55:41.867Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
